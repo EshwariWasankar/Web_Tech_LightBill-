@@ -1,0 +1,12 @@
+# XAMPP files
+*.log
+
+# Database credentials
+dbconnect.php
+
+# Temporary files
+*.tmp
+*.temp
+
+# VS Code settings
+.vscode/
